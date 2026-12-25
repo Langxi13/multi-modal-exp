@@ -1,0 +1,26 @@
+# 仅保留运行所需文件、使用说明和定稿结果。新增源文件时请同步更新下方清单。
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/code/
+!/data/
+!/result/
+
+/code/*
+!/code/config.py
+!/code/download_models.py
+!/code/ensemble_detect.py
+!/code/extract_features.py
+!/code/generate_figures.py
+!/code/requirements.txt
+!/code/run_all.sh
+
+/data/*
+!/data/experiment_1_infos.json
+
+/result/*
+!/result/noisy_labels.csv
+!/result/noisy_labels.json
+!/result/noisy_labels_detailed.json
+!/result/实验一_基于多模态集成模型的噪声标签检测实验报告.pdf

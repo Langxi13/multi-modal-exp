@@ -1,0 +1,3802 @@
+[
+  {
+    "rank": 1,
+    "filename": "n01773157_1520.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "black and gold garden spider, Argiope aurantia",
+    "anomaly_score": 8.845763,
+    "ensemble_pred_prob": 0.959079,
+    "ensemble_text_prob": 0.999849,
+    "ensemble_vis_proto_prob": 0.795997,
+    "annotated_cls_prob": 0.000138,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.999989,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999989,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.999996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.999944,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999944,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.99939,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99939,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.999927,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999927,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "black and gold garden spider, Argiope aurantia",
+        "top1_prob": 0.999784,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999784,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 2,
+    "filename": "n01796340_20055.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "ptarmigan",
+    "anomaly_score": 8.660363,
+    "ensemble_pred_prob": 0.960219,
+    "ensemble_text_prob": 1.0,
+    "ensemble_vis_proto_prob": 0.801097,
+    "annotated_cls_prob": 0.000166,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "ptarmigan",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "ptarmigan",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "ptarmigan",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "ptarmigan",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "ptarmigan",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "ptarmigan",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 3,
+    "filename": "n04201297_5915.JPEG",
+    "annotation_cls": "amphibian, amphibious vehicle",
+    "true_label": "shoji",
+    "anomaly_score": 8.648654,
+    "ensemble_pred_prob": 0.952078,
+    "ensemble_text_prob": 0.999998,
+    "ensemble_vis_proto_prob": 0.760397,
+    "annotated_cls_prob": 0.000167,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "kimono",
+        "top1_prob": 0.566389,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.348374,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": false
+      }
+    }
+  },
+  {
+    "rank": 4,
+    "filename": "n01774384_3946.JPEG",
+    "annotation_cls": "scale, weighing machine",
+    "true_label": "black widow, Latrodectus mactans",
+    "anomaly_score": 8.545625,
+    "ensemble_pred_prob": 0.952939,
+    "ensemble_text_prob": 0.999915,
+    "ensemble_vis_proto_prob": 0.765032,
+    "annotated_cls_prob": 0.000185,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.999984,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999984,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.999994,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999994,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.999981,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999981,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.999657,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999657,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.99996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "black widow, Latrodectus mactans",
+        "top1_prob": 0.999925,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999925,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 5,
+    "filename": "n02167151_11226.JPEG",
+    "annotation_cls": "barn",
+    "true_label": "ground beetle, carabid beetle",
+    "anomaly_score": 8.44305,
+    "ensemble_pred_prob": 0.961138,
+    "ensemble_text_prob": 0.999975,
+    "ensemble_vis_proto_prob": 0.80579,
+    "annotated_cls_prob": 0.000207,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 0.99997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 0.999923,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999923,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 0.999985,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999985,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "ground beetle, carabid beetle",
+        "top1_prob": 0.999976,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999976,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 6,
+    "filename": "n04141076_42764.JPEG",
+    "annotation_cls": "ptarmigan",
+    "true_label": "sax, saxophone",
+    "anomaly_score": 8.367802,
+    "ensemble_pred_prob": 0.946615,
+    "ensemble_text_prob": 0.999013,
+    "ensemble_vis_proto_prob": 0.737022,
+    "annotated_cls_prob": 0.00022,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.996683,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996683,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.999323,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999323,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.999924,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999924,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.999136,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999136,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.9997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.9997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 7,
+    "filename": "n04201297_759.JPEG",
+    "annotation_cls": "warthog",
+    "true_label": "shoji",
+    "anomaly_score": 8.360802,
+    "ensemble_pred_prob": 0.937595,
+    "ensemble_text_prob": 0.999922,
+    "ensemble_vis_proto_prob": 0.688287,
+    "annotated_cls_prob": 0.000219,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999988,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999988,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999927,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999927,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999705,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999705,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "shoji",
+        "top1_prob": 0.999992,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999992,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "shoji",
+        "top1_prob": 0.675158,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.675158,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 8,
+    "filename": "n03444034_8415.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "true_label": "go-kart",
+    "anomaly_score": 8.34341,
+    "ensemble_pred_prob": 0.961055,
+    "ensemble_text_prob": 0.999569,
+    "ensemble_vis_proto_prob": 0.807001,
+    "annotated_cls_prob": 0.000229,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.99993,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99993,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.998004,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998004,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.99991,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99991,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "go-kart",
+        "top1_prob": 0.999787,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999787,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 9,
+    "filename": "n02111277_6971.JPEG",
+    "annotation_cls": "organ, pipe organ",
+    "true_label": "Newfoundland, Newfoundland dog",
+    "anomaly_score": 8.312998,
+    "ensemble_pred_prob": 0.905651,
+    "ensemble_text_prob": 0.999706,
+    "ensemble_vis_proto_prob": 0.529433,
+    "annotated_cls_prob": 0.000222,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999602,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999602,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999863,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999863,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999913,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999913,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999593,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999593,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999559,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999559,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "Newfoundland, Newfoundland dog",
+        "top1_prob": 0.999246,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999246,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 10,
+    "filename": "n07754684_18594.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "jackfruit, jak, jack",
+    "anomaly_score": 8.261694,
+    "ensemble_pred_prob": 0.908089,
+    "ensemble_text_prob": 0.999948,
+    "ensemble_vis_proto_prob": 0.540652,
+    "annotated_cls_prob": 0.000234,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999968,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999968,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999956,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999956,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999819,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999819,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999586,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999586,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 11,
+    "filename": "n03325584_10680.JPEG",
+    "annotation_cls": "ptarmigan",
+    "true_label": "feather boa, boa",
+    "anomaly_score": 8.259192,
+    "ensemble_pred_prob": 0.882889,
+    "ensemble_text_prob": 0.998569,
+    "ensemble_vis_proto_prob": 0.420169,
+    "annotated_cls_prob": 0.000228,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 0.999688,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999688,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 0.9952,
+        "annotated_cls_prob": 1e-05,
+        "true_label_prob": 0.9952,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 0.999971,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999971,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 0.997986,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.997986,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "feather boa, boa",
+        "top1_prob": 0.999536,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999536,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 12,
+    "filename": "n02965783_3501.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "true_label": "car mirror",
+    "anomaly_score": 8.218322,
+    "ensemble_pred_prob": 0.953759,
+    "ensemble_text_prob": 0.999968,
+    "ensemble_vis_proto_prob": 0.768924,
+    "annotated_cls_prob": 0.000257,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "car mirror",
+        "top1_prob": 0.999981,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999981,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "car mirror",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "car mirror",
+        "top1_prob": 0.999962,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999962,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "car mirror",
+        "top1_prob": 0.999897,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999897,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "car mirror",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "car mirror",
+        "top1_prob": 0.999471,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999471,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 13,
+    "filename": "n02486261_7715.JPEG",
+    "annotation_cls": "parachute, chute",
+    "true_label": "patas, hussar monkey, Erythrocebus patas",
+    "anomaly_score": 8.153472,
+    "ensemble_pred_prob": 0.946579,
+    "ensemble_text_prob": 0.999967,
+    "ensemble_vis_proto_prob": 0.733025,
+    "annotated_cls_prob": 0.000272,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.999984,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999984,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.999969,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999969,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.999885,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999885,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "patas, hussar monkey, Erythrocebus patas",
+        "top1_prob": 0.996203,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996203,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 14,
+    "filename": "n04141076_42138.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "true_label": "sax, saxophone",
+    "anomaly_score": 8.13847,
+    "ensemble_pred_prob": 0.959969,
+    "ensemble_text_prob": 0.99658,
+    "ensemble_vis_proto_prob": 0.813528,
+    "annotated_cls_prob": 0.00028,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.986786,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.986786,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.996195,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996195,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.999926,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999926,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.99999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "sax, saxophone",
+        "top1_prob": 0.99937,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99937,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 15,
+    "filename": "n02105641_12123.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "true_label": "Old English sheepdog, bobtail",
+    "anomaly_score": 8.137903,
+    "ensemble_pred_prob": 0.915419,
+    "ensemble_text_prob": 0.999553,
+    "ensemble_vis_proto_prob": 0.578883,
+    "annotated_cls_prob": 0.000267,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999205,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999205,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999018,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999018,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999558,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999558,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999985,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999985,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "Old English sheepdog, bobtail",
+        "top1_prob": 0.999335,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999335,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 16,
+    "filename": "n07584110_7415.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "consomme",
+    "anomaly_score": 8.054573,
+    "ensemble_pred_prob": 0.941911,
+    "ensemble_text_prob": 0.998429,
+    "ensemble_vis_proto_prob": 0.715837,
+    "annotated_cls_prob": 0.000299,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.99958,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99958,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.992673,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.992673,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.999919,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999919,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.999974,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999974,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "consomme",
+        "top1_prob": 0.996812,
+        "annotated_cls_prob": 2e-06,
+        "true_label_prob": 0.996812,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 17,
+    "filename": "n02490219_6536.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "true_label": "marmoset",
+    "anomaly_score": 8.04013,
+    "ensemble_pred_prob": 0.946732,
+    "ensemble_text_prob": 0.999951,
+    "ensemble_vis_proto_prob": 0.733855,
+    "annotated_cls_prob": 0.000305,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "marmoset",
+        "top1_prob": 0.999979,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999979,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "marmoset",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "marmoset",
+        "top1_prob": 0.999976,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999976,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "marmoset",
+        "top1_prob": 0.999809,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999809,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "marmoset",
+        "top1_prob": 0.999991,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999991,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "marmoset",
+        "top1_prob": 0.99922,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99922,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 18,
+    "filename": "n07754684_33567.JPEG",
+    "annotation_cls": "European fire salamander, Salamandra salamandra",
+    "true_label": "jackfruit, jak, jack",
+    "anomaly_score": 8.030074,
+    "ensemble_pred_prob": 0.957129,
+    "ensemble_text_prob": 0.999997,
+    "ensemble_vis_proto_prob": 0.785658,
+    "annotated_cls_prob": 0.000311,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.99999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "jackfruit, jak, jack",
+        "top1_prob": 0.999898,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999898,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 19,
+    "filename": "n02112137_18078.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "chow, chow chow",
+    "anomaly_score": 8.019396,
+    "ensemble_pred_prob": 0.89414,
+    "ensemble_text_prob": 0.999877,
+    "ensemble_vis_proto_prob": 0.471189,
+    "annotated_cls_prob": 0.000294,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 0.999937,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999937,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 0.999995,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999995,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 0.999737,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999737,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 0.999718,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999718,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "chow, chow chow",
+        "top1_prob": 0.999954,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999954,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 20,
+    "filename": "n03095699_26813.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "container ship, containership, container vessel",
+    "anomaly_score": 8.001136,
+    "ensemble_pred_prob": 0.963118,
+    "ensemble_text_prob": 0.999918,
+    "ensemble_vis_proto_prob": 0.815921,
+    "annotated_cls_prob": 0.000323,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999916,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999916,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999975,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999975,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999739,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999739,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999958,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999958,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "container ship, containership, container vessel",
+        "top1_prob": 0.999172,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999172,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 21,
+    "filename": "n04200800_13215.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "shoe shop, shoe-shop, shoe store",
+    "anomaly_score": 7.973633,
+    "ensemble_pred_prob": 0.828031,
+    "ensemble_text_prob": 0.962718,
+    "ensemble_vis_proto_prob": 0.289282,
+    "annotated_cls_prob": 0.000285,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.997958,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.997958,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.99962,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99962,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.948261,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.948261,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.881456,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.881456,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.986295,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.986295,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "shoe shop, shoe-shop, shoe store",
+        "top1_prob": 0.766122,
+        "annotated_cls_prob": 2e-06,
+        "true_label_prob": 0.766122,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 22,
+    "filename": "n02328150_15419.JPEG",
+    "annotation_cls": "chiton, coat-of-mail shell, sea cradle, polyplacophore",
+    "true_label": "Angora, Angora rabbit",
+    "anomaly_score": 7.867097,
+    "ensemble_pred_prob": 0.935797,
+    "ensemble_text_prob": 0.999988,
+    "ensemble_vis_proto_prob": 0.679032,
+    "annotated_cls_prob": 0.000358,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 0.999996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 0.999947,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999947,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "Angora, Angora rabbit",
+        "top1_prob": 0.999929,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999929,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 23,
+    "filename": "n03854065_64701.JPEG",
+    "annotation_cls": "wok",
+    "true_label": "organ, pipe organ",
+    "anomaly_score": 7.818055,
+    "ensemble_pred_prob": 0.962907,
+    "ensemble_text_prob": 0.999952,
+    "ensemble_vis_proto_prob": 0.814728,
+    "annotated_cls_prob": 0.000387,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 0.999847,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999847,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 0.999933,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999933,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 0.999981,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999981,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "organ, pipe organ",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 24,
+    "filename": "n01753488_7741.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "anomaly_score": 7.800229,
+    "ensemble_pred_prob": 0.929889,
+    "ensemble_text_prob": 0.999978,
+    "ensemble_vis_proto_prob": 0.649531,
+    "annotated_cls_prob": 0.000381,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999972,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999972,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999947,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999947,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999982,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999982,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999995,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999995,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999989,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999989,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 25,
+    "filename": "n07880968_6174.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "burrito",
+    "anomaly_score": 7.790536,
+    "ensemble_pred_prob": 0.945144,
+    "ensemble_text_prob": 0.999936,
+    "ensemble_vis_proto_prob": 0.725978,
+    "annotated_cls_prob": 0.000391,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "burrito",
+        "top1_prob": 0.999933,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999933,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "burrito",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "burrito",
+        "top1_prob": 0.999942,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999942,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "burrito",
+        "top1_prob": 0.999806,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999806,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "burrito",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "burrito",
+        "top1_prob": 0.999739,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999739,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 26,
+    "filename": "n01753488_6703.JPEG",
+    "annotation_cls": "Newfoundland, Newfoundland dog",
+    "true_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+    "anomaly_score": 7.775518,
+    "ensemble_pred_prob": 0.916266,
+    "ensemble_text_prob": 0.99982,
+    "ensemble_vis_proto_prob": 0.582049,
+    "annotated_cls_prob": 0.000385,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999971,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999971,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999983,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999983,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999647,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999647,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999765,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999765,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.999734,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999734,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus",
+        "top1_prob": 0.99844,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99844,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 27,
+    "filename": "n03218198_598.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "dogsled, dog sled, dog sleigh",
+    "anomaly_score": 7.765519,
+    "ensemble_pred_prob": 0.958973,
+    "ensemble_text_prob": 0.999945,
+    "ensemble_vis_proto_prob": 0.795084,
+    "annotated_cls_prob": 0.000407,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 0.999828,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999828,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 0.999967,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999967,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 0.999929,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999929,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "dogsled, dog sled, dog sleigh",
+        "top1_prob": 0.999874,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999874,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 28,
+    "filename": "n03444034_5021.JPEG",
+    "annotation_cls": "stingray",
+    "true_label": "go-kart",
+    "anomaly_score": 7.753013,
+    "ensemble_pred_prob": 0.957381,
+    "ensemble_text_prob": 0.999495,
+    "ensemble_vis_proto_prob": 0.788925,
+    "annotated_cls_prob": 0.000411,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.999943,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.999943,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.997834,
+        "annotated_cls_prob": 8.4e-05,
+        "true_label_prob": 0.997834,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 0.999697,
+        "annotated_cls_prob": 2e-06,
+        "true_label_prob": 0.999697,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "go-kart",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "go-kart",
+        "top1_prob": 0.999717,
+        "annotated_cls_prob": 3e-06,
+        "true_label_prob": 0.999717,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 29,
+    "filename": "n04398044_6461.JPEG",
+    "annotation_cls": "black widow, Latrodectus mactans",
+    "true_label": "teapot",
+    "anomaly_score": 7.7321,
+    "ensemble_pred_prob": 0.913404,
+    "ensemble_text_prob": 0.999783,
+    "ensemble_vis_proto_prob": 0.56789,
+    "annotated_cls_prob": 0.0004,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "teapot",
+        "top1_prob": 0.999637,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999637,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "teapot",
+        "top1_prob": 0.999976,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999976,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "teapot",
+        "top1_prob": 0.999842,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999842,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "teapot",
+        "top1_prob": 0.999471,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999471,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "teapot",
+        "top1_prob": 0.999987,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999987,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "teapot",
+        "top1_prob": 0.998027,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998027,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 30,
+    "filename": "n02397096_923.JPEG",
+    "annotation_cls": "container ship, containership, container vessel",
+    "true_label": "warthog",
+    "anomaly_score": 7.696597,
+    "ensemble_pred_prob": 0.891316,
+    "ensemble_text_prob": 0.999975,
+    "ensemble_vis_proto_prob": 0.456678,
+    "annotated_cls_prob": 0.000405,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "warthog",
+        "top1_prob": 0.99997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "warthog",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "warthog",
+        "top1_prob": 0.999973,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999973,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "warthog",
+        "top1_prob": 0.99994,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99994,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "warthog",
+        "top1_prob": 0.999993,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999993,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "warthog",
+        "top1_prob": 0.990182,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.990182,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 31,
+    "filename": "n02106030_7554.JPEG",
+    "annotation_cls": "stingray",
+    "true_label": "collie",
+    "anomaly_score": 7.684514,
+    "ensemble_pred_prob": 0.808889,
+    "ensemble_text_prob": 0.921918,
+    "ensemble_vis_proto_prob": 0.356775,
+    "annotated_cls_prob": 0.000372,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "collie",
+        "top1_prob": 0.993828,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.993828,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "collie",
+        "top1_prob": 0.739009,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.739009,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "collie",
+        "top1_prob": 0.981563,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.981563,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "collie",
+        "top1_prob": 0.977609,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.977609,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "collie",
+        "top1_prob": 0.917581,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.917581,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "collie",
+        "top1_prob": 0.998525,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998525,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 32,
+    "filename": "n04596742_11751.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "wok",
+    "anomaly_score": 7.677417,
+    "ensemble_pred_prob": 0.848407,
+    "ensemble_text_prob": 0.999425,
+    "ensemble_vis_proto_prob": 0.244335,
+    "annotated_cls_prob": 0.000393,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "wok",
+        "top1_prob": 0.999661,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999661,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "wok",
+        "top1_prob": 0.99997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "wok",
+        "top1_prob": 0.997947,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.997947,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "wok",
+        "top1_prob": 0.999555,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999555,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "wok",
+        "top1_prob": 0.999992,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999992,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "wok",
+        "top1_prob": 0.998842,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998842,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 33,
+    "filename": "n07584110_3022.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "consomme",
+    "anomaly_score": 7.672037,
+    "ensemble_pred_prob": 0.928766,
+    "ensemble_text_prob": 0.999908,
+    "ensemble_vis_proto_prob": 0.644198,
+    "annotated_cls_prob": 0.000432,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.999945,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999945,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.999695,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999695,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 0.9999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.9999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "consomme",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "consomme",
+        "top1_prob": 0.996722,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996722,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 34,
+    "filename": "n01498041_7801.JPEG",
+    "annotation_cls": "Ibizan hound, Ibizan Podenco",
+    "true_label": "stingray",
+    "anomaly_score": 7.624702,
+    "ensemble_pred_prob": 0.922561,
+    "ensemble_text_prob": 0.999945,
+    "ensemble_vis_proto_prob": 0.613025,
+    "annotated_cls_prob": 0.00045,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "stingray",
+        "top1_prob": 0.999952,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999952,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "stingray",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "stingray",
+        "top1_prob": 0.999846,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999846,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "stingray",
+        "top1_prob": 0.999927,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999927,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "stingray",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "stingray",
+        "top1_prob": 0.99964,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99964,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 35,
+    "filename": "n03208938_5977.JPEG",
+    "annotation_cls": "castle",
+    "true_label": "disk brake, disc brake",
+    "anomaly_score": 7.590727,
+    "ensemble_pred_prob": 0.920723,
+    "ensemble_text_prob": 0.99998,
+    "ensemble_vis_proto_prob": 0.603695,
+    "annotated_cls_prob": 0.000465,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 0.999995,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999995,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 0.999992,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999992,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 0.999911,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999911,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "disk brake, disc brake",
+        "top1_prob": 0.999917,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999917,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 36,
+    "filename": "n03763968_12741.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "military uniform",
+    "anomaly_score": 7.584653,
+    "ensemble_pred_prob": 0.891355,
+    "ensemble_text_prob": 0.995655,
+    "ensemble_vis_proto_prob": 0.474157,
+    "annotated_cls_prob": 0.000453,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "military uniform",
+        "top1_prob": 0.986246,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.986246,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "military uniform",
+        "top1_prob": 0.999984,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999984,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "military uniform",
+        "top1_prob": 0.996705,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996705,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "military uniform",
+        "top1_prob": 0.995375,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.995375,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "military uniform",
+        "top1_prob": 0.999964,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999964,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "military uniform",
+        "top1_prob": 0.998265,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998265,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 37,
+    "filename": "n01818515_8964.JPEG",
+    "annotation_cls": "harvestman, daddy longlegs, Phalangium opilio",
+    "true_label": "macaw",
+    "anomaly_score": 7.545853,
+    "ensemble_pred_prob": 0.905285,
+    "ensemble_text_prob": 0.996031,
+    "ensemble_vis_proto_prob": 0.542301,
+    "annotated_cls_prob": 0.000478,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "macaw",
+        "top1_prob": 0.99197,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99197,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "macaw",
+        "top1_prob": 0.999947,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999947,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "macaw",
+        "top1_prob": 0.991906,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.991906,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "macaw",
+        "top1_prob": 0.996682,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996682,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "macaw",
+        "top1_prob": 0.999649,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999649,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "macaw",
+        "top1_prob": 0.998181,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998181,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 38,
+    "filename": "n07753275_1559.JPEG",
+    "annotation_cls": "swing",
+    "true_label": "pineapple, ananas",
+    "anomaly_score": 7.540934,
+    "ensemble_pred_prob": 0.862348,
+    "ensemble_text_prob": 0.932618,
+    "ensemble_vis_proto_prob": 0.58127,
+    "annotated_cls_prob": 0.000458,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.996085,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.996085,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.999921,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999921,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.982351,
+        "annotated_cls_prob": 5e-06,
+        "true_label_prob": 0.982351,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.885807,
+        "annotated_cls_prob": 4e-06,
+        "true_label_prob": 0.885807,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.798928,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.798928,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "pineapple, ananas",
+        "top1_prob": 0.967772,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.967772,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 39,
+    "filename": "n04505470_1694.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "typewriter keyboard",
+    "anomaly_score": 7.524727,
+    "ensemble_pred_prob": 0.905764,
+    "ensemble_text_prob": 0.999973,
+    "ensemble_vis_proto_prob": 0.528927,
+    "annotated_cls_prob": 0.000489,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.999988,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999988,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.999972,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999972,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.999909,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999909,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "typewriter keyboard",
+        "top1_prob": 0.997743,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.997743,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 40,
+    "filename": "n04372370_15845.JPEG",
+    "annotation_cls": "ground beetle, carabid beetle",
+    "true_label": "switch, electric switch, electrical switch",
+    "anomaly_score": 7.499484,
+    "ensemble_pred_prob": 0.731508,
+    "ensemble_text_prob": 0.867097,
+    "ensemble_vis_proto_prob": 0.189152,
+    "annotated_cls_prob": 0.000405,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.65326,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.65326,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.995056,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.995056,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.841018,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.841018,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.88444,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.88444,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.96171,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.96171,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "switch, electric switch, electrical switch",
+        "top1_prob": 0.897609,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.897609,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 41,
+    "filename": "n01843383_6585.JPEG",
+    "annotation_cls": "ptarmigan",
+    "true_label": "toucan",
+    "anomaly_score": 7.489259,
+    "ensemble_pred_prob": 0.938957,
+    "ensemble_text_prob": 0.999282,
+    "ensemble_vis_proto_prob": 0.697654,
+    "annotated_cls_prob": 0.000525,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "toucan",
+        "top1_prob": 0.999709,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999709,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "toucan",
+        "top1_prob": 0.999993,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999993,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "toucan",
+        "top1_prob": 0.99903,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99903,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "toucan",
+        "top1_prob": 0.99781,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99781,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "toucan",
+        "top1_prob": 0.99987,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99987,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "toucan",
+        "top1_prob": 0.999246,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999246,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 42,
+    "filename": "n02951358_11450.JPEG",
+    "annotation_cls": "marmoset",
+    "true_label": "canoe",
+    "anomaly_score": 7.431079,
+    "ensemble_pred_prob": 0.864542,
+    "ensemble_text_prob": 0.999417,
+    "ensemble_vis_proto_prob": 0.325045,
+    "annotated_cls_prob": 0.000512,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "canoe",
+        "top1_prob": 0.997705,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.997705,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "canoe",
+        "top1_prob": 0.999962,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999962,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "canoe",
+        "top1_prob": 0.999859,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999859,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "canoe",
+        "top1_prob": 0.999563,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999563,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "canoe",
+        "top1_prob": 0.999995,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999995,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "canoe",
+        "top1_prob": 0.999886,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999886,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 43,
+    "filename": "n03930630_19004.JPEG",
+    "annotation_cls": "Old English sheepdog, bobtail",
+    "true_label": "pickup, pickup truck",
+    "anomaly_score": 7.058895,
+    "ensemble_pred_prob": 0.939612,
+    "ensemble_text_prob": 0.999399,
+    "ensemble_vis_proto_prob": 0.700465,
+    "annotated_cls_prob": 0.000808,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.998682,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.998682,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.999999,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999999,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.998671,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998671,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.999648,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999648,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.999997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "pickup, pickup truck",
+        "top1_prob": 0.999731,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999731,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 44,
+    "filename": "n04493381_7677.JPEG",
+    "annotation_cls": "black and gold garden spider, Argiope aurantia",
+    "true_label": "tub, vat",
+    "anomaly_score": 7.012679,
+    "ensemble_pred_prob": 0.634349,
+    "ensemble_text_prob": 0.712341,
+    "ensemble_vis_proto_prob": 0.32238,
+    "annotated_cls_prob": 0.000571,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 4,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "tub, vat",
+        "top1_prob": 0.561781,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.561781,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "tub, vat",
+        "top1_prob": 0.999597,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999597,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "bath towel",
+        "top1_prob": 0.312313,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.170488,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": false
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "tub, vat",
+        "top1_prob": 0.837768,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.837768,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "tub, vat",
+        "top1_prob": 0.992071,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.992071,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "tub, vat",
+        "top1_prob": 0.975769,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.975769,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 45,
+    "filename": "n04344873_14045.JPEG",
+    "annotation_cls": "siamang, Hylobates syndactylus, Symphalangus syndactylus",
+    "true_label": "studio couch, day bed",
+    "anomaly_score": 6.859564,
+    "ensemble_pred_prob": 0.890714,
+    "ensemble_text_prob": 0.999942,
+    "ensemble_vis_proto_prob": 0.4538,
+    "annotated_cls_prob": 0.000935,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.999985,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999985,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.999995,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999995,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.999974,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999974,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.999769,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999769,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.999987,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999987,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "studio couch, day bed",
+        "top1_prob": 0.994491,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.994491,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 46,
+    "filename": "n04548362_37677.JPEG",
+    "annotation_cls": "bolete",
+    "true_label": "wallet, billfold, notecase, pocketbook",
+    "anomaly_score": 6.788623,
+    "ensemble_pred_prob": 0.855151,
+    "ensemble_text_prob": 0.999727,
+    "ensemble_vis_proto_prob": 0.276845,
+    "annotated_cls_prob": 0.000963,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 0.999704,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.999704,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 0.998945,
+        "annotated_cls_prob": 7e-06,
+        "true_label_prob": 0.998945,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 0.999987,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999987,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "wallet, billfold, notecase, pocketbook",
+        "top1_prob": 0.999889,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999889,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 47,
+    "filename": "n03633091_5578.JPEG",
+    "annotation_cls": "Angora, Angora rabbit",
+    "true_label": "ladle",
+    "anomaly_score": 6.604913,
+    "ensemble_pred_prob": 0.856648,
+    "ensemble_text_prob": 0.999926,
+    "ensemble_vis_proto_prob": 0.283537,
+    "annotated_cls_prob": 0.00116,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "ladle",
+        "top1_prob": 0.999874,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999874,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "ladle",
+        "top1_prob": 1.0,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 1.0,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "ladle",
+        "top1_prob": 0.999787,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999787,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "ladle",
+        "top1_prob": 0.99997,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.99997,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "ladle",
+        "top1_prob": 0.999998,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "ladle",
+        "top1_prob": 0.999736,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999736,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 48,
+    "filename": "n02497673_3518.JPEG",
+    "annotation_cls": "Blenheim spaniel",
+    "true_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+    "anomaly_score": 6.520518,
+    "ensemble_pred_prob": 0.867543,
+    "ensemble_text_prob": 0.950051,
+    "ensemble_vis_proto_prob": 0.53751,
+    "annotated_cls_prob": 0.001278,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.768065,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.768065,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.999505,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999505,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.995461,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.995461,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.987329,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.987329,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.999895,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999895,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "Madagascar cat, ring-tailed lemur, Lemur catta",
+        "top1_prob": 0.999056,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999056,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 49,
+    "filename": "n04371774_5827.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "true_label": "swing",
+    "anomaly_score": 6.351344,
+    "ensemble_pred_prob": 0.859648,
+    "ensemble_text_prob": 0.999716,
+    "ensemble_vis_proto_prob": 0.299379,
+    "annotated_cls_prob": 0.001499,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "swing",
+        "top1_prob": 0.999625,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999625,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "swing",
+        "top1_prob": 0.999996,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999996,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "swing",
+        "top1_prob": 0.999523,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999523,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "swing",
+        "top1_prob": 0.999461,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999461,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "swing",
+        "top1_prob": 0.999973,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.999973,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "swing",
+        "top1_prob": 0.973173,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.973173,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  },
+  {
+    "rank": 50,
+    "filename": "n03759954_18744.JPEG",
+    "annotation_cls": "English springer, English springer spaniel",
+    "true_label": "microphone, mike",
+    "anomaly_score": 6.171622,
+    "ensemble_pred_prob": 0.761245,
+    "ensemble_text_prob": 0.888598,
+    "ensemble_vis_proto_prob": 0.251833,
+    "annotated_cls_prob": 0.001589,
+    "disagree_votes_5": 5,
+    "disagree_votes_6": 6,
+    "pred_agreement_votes_5": 5,
+    "per_model": {
+      "siglip2_giant_384": {
+        "short_name": "SigLIP2-G/16",
+        "in_ensemble": true,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.956093,
+        "annotated_cls_prob": 2.5e-05,
+        "true_label_prob": 0.956093,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "dfn5b_vit_h_378": {
+        "short_name": "DFN5B-H/14",
+        "in_ensemble": true,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.998837,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.998837,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "siglip2_so400m_384": {
+        "short_name": "SigLIP2-SO400M",
+        "in_ensemble": true,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.594998,
+        "annotated_cls_prob": 2.6e-05,
+        "true_label_prob": 0.594998,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "metaclip_vit_h_224": {
+        "short_name": "MetaCLIP-H/14",
+        "in_ensemble": true,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.899838,
+        "annotated_cls_prob": 1e-06,
+        "true_label_prob": 0.899838,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openclip_convnext_xxl": {
+        "short_name": "ConvNeXt-XXL",
+        "in_ensemble": true,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.993223,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.993223,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      },
+      "openai_clip_vit_l_336": {
+        "short_name": "CLIP-L/14-336",
+        "in_ensemble": false,
+        "top1_label": "microphone, mike",
+        "top1_prob": 0.864688,
+        "annotated_cls_prob": 0.0,
+        "true_label_prob": 0.864688,
+        "disagrees_with_annotation": true,
+        "agrees_with_ensemble": true
+      }
+    }
+  }
+]

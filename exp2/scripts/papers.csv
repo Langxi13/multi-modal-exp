@@ -1,0 +1,51 @@
+arxiv_id,title
+1512.03385,Deep Residual Learning for Image Recognition
+2010.11929,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale
+1506.02640,"You Only Look Once: Unified, Real-Time Object Detection"
+2005.12872,End-to-End Object Detection with Transformers
+1703.06870,Mask R-CNN
+2111.06377,Masked Autoencoders Are Scalable Vision Learners
+2304.07193,DINOv2: Learning Robust Visual Features without Supervision
+2508.10104,DINOv3
+2304.02643,Segment Anything
+2511.16719,SAM 3: Segment Anything with Concepts
+1706.03762,Attention Is All You Need
+1810.04805,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+2005.14165,Language Models are Few-Shot Learners
+1908.10084,Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks
+2004.04906,Dense Passage Retrieval for Open-Domain Question Answering
+2005.11401,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+2407.21783,The Llama 3 Herd of Models
+2501.12948,DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning
+2505.09388,Qwen3 Technical Report
+2606.19348,DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence
+2103.00020,Learning Transferable Visual Models From Natural Language Supervision
+2201.12086,BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation
+2301.12597,BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models
+2204.14198,Flamingo: a Visual Language Model for Few-Shot Learning
+2304.08485,Visual Instruction Tuning
+2303.15343,Sigmoid Loss for Language Image Pre-Training
+2311.06242,Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks
+2303.08774,GPT-4 Technical Report
+2502.14786,"SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features"
+2511.21631,Qwen3-VL Technical Report
+1312.6114,Auto-Encoding Variational Bayes
+1406.2661,Generative Adversarial Networks
+2006.11239,Denoising Diffusion Probabilistic Models
+2010.02502,Denoising Diffusion Implicit Models
+2112.10752,High-Resolution Image Synthesis with Latent Diffusion Models
+2212.09748,Scalable Diffusion Models with Transformers
+2210.02747,Flow Matching for Generative Modeling
+2209.03003,Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow
+2503.20314,Wan: Open and Advanced Large-Scale Video Generative Models
+2607.19064,Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing
+1312.5602,Playing Atari with Deep Reinforcement Learning
+1707.06347,Proximal Policy Optimization Algorithms
+1801.01290,Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor
+1803.10122,World Models
+2307.15818,RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control
+2406.09246,OpenVLA: An Open-Source Vision-Language-Action Model
+2410.24164,π₀: A Vision-Language-Action Flow Model for General Robot Control
+2506.09985,"V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+2603.14482,V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning
+2605.30280,"Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments"

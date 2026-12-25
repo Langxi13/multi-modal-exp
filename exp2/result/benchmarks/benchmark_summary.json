@@ -1,0 +1,1510 @@
+{
+  "meta": {
+    "num_papers": 50,
+    "num_chunks": 7334,
+    "paper_candidates": {
+      "dense_initial": 150,
+      "dense_min_docs": 5,
+      "bm25_limit": 150,
+      "ranking": "cosine, ties by chunk ID, double dense pool until five documents are available"
+    },
+    "num_paper_queries": 30,
+    "num_multi_target_paper_queries": 14,
+    "num_images": 128,
+    "image_score": "FP32 cosine per modality, then min-max fusion using the selected visual weight",
+    "num_image_queries": 40,
+    "topics": [
+      "CV",
+      "NLP",
+      "Multimodal",
+      "Generative",
+      "RL_Embodied"
+    ],
+    "metric_definitions": {
+      "paper_hit_at_k": "Fraction of queries with at least 1 relevant target paper in top-k.",
+      "paper_recall_at_k": "Macro average of |top_k ∩ targets| / |targets| across queries.",
+      "paper_mrr_at_5": "Mean reciprocal rank of the first relevant target in top-5.",
+      "image_p_at_5": "Number of relevant images in the top five divided by five.",
+      "image_recall_at_5_capped": "Hits in top-5 divided by min(5, num_relevant_in_gallery).",
+      "image_recall_at_5_full": "Hits in top-5 divided by num_relevant_in_gallery.",
+      "image_mrr_at_10": "Mean reciprocal rank of the first relevant image in top-10.",
+      "latency": "Mean retrieval time per query in milliseconds."
+    },
+    "num_labeled_images": 126,
+    "num_image_captions": 128,
+    "classification_groups": "Classification uses five reference groups of ten papers in appendix order."
+  },
+  "paper_retrieval": {
+    "all-MiniLM-L6-v2 (dense)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 0.5333,
+          "hit_at_5": 0.6667,
+          "recall_at_1": 0.3917,
+          "recall_at_5": 0.6,
+          "mrr_at_5": 0.5817,
+          "avg_single_query_ms": 6.84,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 0.9333,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6833,
+          "recall_at_5": 0.9333,
+          "mrr_at_5": 0.9667,
+          "avg_single_query_ms": 6.86,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 0.1333,
+          "hit_at_5": 0.3333,
+          "recall_at_1": 0.1,
+          "recall_at_5": 0.2667,
+          "mrr_at_5": 0.1967,
+          "avg_single_query_ms": 6.83,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "paraphrase-multilingual-MiniLM-L12-v2 (dense)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 0.9,
+          "hit_at_5": 0.9667,
+          "recall_at_1": 0.6667,
+          "recall_at_5": 0.9167,
+          "mrr_at_5": 0.9278,
+          "avg_single_query_ms": 9.81,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 0.9333,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6833,
+          "recall_at_5": 0.9333,
+          "mrr_at_5": 0.9556,
+          "avg_single_query_ms": 9.84,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 0.8667,
+          "hit_at_5": 0.9333,
+          "recall_at_1": 0.65,
+          "recall_at_5": 0.9,
+          "mrr_at_5": 0.9,
+          "avg_single_query_ms": 9.78,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "bge-m3 (dense)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 0.95,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 20.56,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 0.9667,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 20.96,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 0.9333,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 20.17,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "bge-m3 + BM25": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 0.9333,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6833,
+          "recall_at_5": 0.9667,
+          "mrr_at_5": 0.9611,
+          "avg_single_query_ms": 63.12,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 43.63,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 0.8667,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6167,
+          "recall_at_5": 0.9333,
+          "mrr_at_5": 0.9222,
+          "avg_single_query_ms": 82.6,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "qwen3-embedding-4b (dense)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 43.67,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 43.88,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 43.45,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "qwen3-embedding-4b + BM25": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 0.9667,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.7167,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.9833,
+          "avg_single_query_ms": 85.82,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 65.8,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 0.9333,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6833,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.9667,
+          "avg_single_query_ms": 105.84,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "bge-m3 + BM25 + bge-reranker-v2-m3 (mid default)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 0.9667,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.7167,
+          "recall_at_5": 0.9667,
+          "mrr_at_5": 0.9833,
+          "avg_single_query_ms": 270.01,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 0.9333,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.6833,
+          "recall_at_5": 0.9667,
+          "mrr_at_5": 0.9667,
+          "avg_single_query_ms": 235.7,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 0.9667,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 304.33,
+          "avg_returned_docs": 5.0
+        }
+      }
+    },
+    "qwen3-embedding-4b + BM25 + qwen3-reranker-4b (pro default)": {
+      "metrics": {
+        "overall": {
+          "n": 30,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 934.87,
+          "avg_returned_docs": 5.0
+        },
+        "en": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 871.62,
+          "avg_returned_docs": 5.0
+        },
+        "zh": {
+          "n": 15,
+          "hit_at_1": 1.0,
+          "hit_at_5": 1.0,
+          "recall_at_1": 0.75,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "avg_single_query_ms": 998.11,
+          "avg_returned_docs": 5.0
+        }
+      }
+    }
+  },
+  "paper_query_timing": {
+    "resident": {
+      "lite": [
+        {
+          "query": "What is the main architecture of Transformer?",
+          "first_call_ms": 1695.3,
+          "repeat_3_median_ms": 175.6,
+          "repeat_3_p95_ms": 184.6
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "first_call_ms": 70.1,
+          "repeat_3_median_ms": 70.1,
+          "repeat_3_p95_ms": 71.9
+        },
+        {
+          "query": "策略梯度中的近端策略优化",
+          "first_call_ms": 60.7,
+          "repeat_3_median_ms": 57.9,
+          "repeat_3_p95_ms": 59.6
+        }
+      ],
+      "pro": [
+        {
+          "query": "What is the main architecture of Transformer?",
+          "first_call_ms": 13445.6,
+          "repeat_3_median_ms": 1899.7,
+          "repeat_3_p95_ms": 2012.1
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "first_call_ms": 2111.6,
+          "repeat_3_median_ms": 2003.6,
+          "repeat_3_p95_ms": 2375.1
+        },
+        {
+          "query": "策略梯度中的近端策略优化",
+          "first_call_ms": 1962.9,
+          "repeat_3_median_ms": 2045.8,
+          "repeat_3_p95_ms": 2073.4
+        }
+      ]
+    },
+    "command_line": {
+      "lite": [
+        {
+          "query": "What is the main architecture of Transformer?",
+          "elapsed_wall_ms": 12212.2
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "elapsed_wall_ms": 11976.9
+        },
+        {
+          "query": "策略梯度中的近端策略优化",
+          "elapsed_wall_ms": 11875.4
+        }
+      ],
+      "pro": [
+        {
+          "query": "What is the main architecture of Transformer?",
+          "elapsed_wall_ms": 25918.2
+        },
+        {
+          "query": "Transformer 的核心架构是什么？",
+          "elapsed_wall_ms": 26476.2
+        },
+        {
+          "query": "策略梯度中的近端策略优化",
+          "elapsed_wall_ms": 28417.6
+        }
+      ]
+    }
+  },
+  "paper_classification": {
+    "all-MiniLM-L6-v2 (no gloss)": {
+      "elapsed_s": 0.067,
+      "metrics": {
+        "agreement_count": 32,
+        "total": 50,
+        "agreement_rate": 0.64,
+        "macro_f1": 0.574,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          },
+          "NLP": {
+            "hit": 6,
+            "total": 10,
+            "rate": 0.6
+          },
+          "Multimodal": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 6,
+            "total": 10,
+            "rate": 0.6
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            7,
+            2,
+            0
+          ],
+          [
+            0,
+            6,
+            3,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            2,
+            6
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "all-MiniLM-L6-v2 (glossed)": {
+      "elapsed_s": 0.068,
+      "metrics": {
+        "agreement_count": 34,
+        "total": 50,
+        "agreement_rate": 0.68,
+        "macro_f1": 0.6779,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 4,
+            "total": 10,
+            "rate": 0.4
+          },
+          "NLP": {
+            "hit": 4,
+            "total": 10,
+            "rate": 0.4
+          },
+          "Multimodal": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 6,
+            "total": 10,
+            "rate": 0.6
+          }
+        },
+        "confusion_matrix": [
+          [
+            4,
+            0,
+            5,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            5,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            6
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "paraphrase-multilingual-MiniLM-L12-v2 (glossed)": {
+      "elapsed_s": 0.076,
+      "metrics": {
+        "agreement_count": 27,
+        "total": 50,
+        "agreement_rate": 0.54,
+        "macro_f1": 0.4822,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          },
+          "NLP": {
+            "hit": 3,
+            "total": 10,
+            "rate": 0.3
+          },
+          "Multimodal": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 5,
+            "total": 10,
+            "rate": 0.5
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            4,
+            0,
+            6
+          ],
+          [
+            0,
+            3,
+            4,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            5
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "bge-m3 (glossed)": {
+      "elapsed_s": 0.506,
+      "metrics": {
+        "agreement_count": 28,
+        "total": 50,
+        "agreement_rate": 0.56,
+        "macro_f1": 0.5171,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 2,
+            "total": 10,
+            "rate": 0.2
+          },
+          "NLP": {
+            "hit": 2,
+            "total": 10,
+            "rate": 0.2
+          },
+          "Multimodal": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "Generative": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "RL_Embodied": {
+            "hit": 6,
+            "total": 10,
+            "rate": 0.6
+          }
+        },
+        "confusion_matrix": [
+          [
+            2,
+            0,
+            4,
+            0,
+            4
+          ],
+          [
+            0,
+            2,
+            4,
+            2,
+            2
+          ],
+          [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            1,
+            6
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "qwen3-embedding-4b (glossed)": {
+      "elapsed_s": 1.43,
+      "metrics": {
+        "agreement_count": 33,
+        "total": 50,
+        "agreement_rate": 0.66,
+        "macro_f1": 0.5969,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 5,
+            "total": 10,
+            "rate": 0.5
+          },
+          "NLP": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          },
+          "Multimodal": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 8,
+            "total": 10,
+            "rate": 0.8
+          }
+        },
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            5,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            8
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "bge-reranker-v2-m3 (mid default, glossed)": {
+      "elapsed_s": 1.83,
+      "metrics": {
+        "agreement_count": 26,
+        "total": 50,
+        "agreement_rate": 0.52,
+        "macro_f1": 0.4592,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          },
+          "NLP": {
+            "hit": 5,
+            "total": 10,
+            "rate": 0.5
+          },
+          "Multimodal": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "Generative": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "RL_Embodied": {
+            "hit": 3,
+            "total": 10,
+            "rate": 0.3
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            3,
+            0,
+            4
+          ],
+          [
+            0,
+            5,
+            3,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            0,
+            3
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "qwen3.5-0.8b (LLM standalone)": {
+      "elapsed_s": 82.78,
+      "metrics": {
+        "agreement_count": 16,
+        "total": 50,
+        "agreement_rate": 0.32,
+        "macro_f1": 0.2587,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          },
+          "NLP": {
+            "hit": 3,
+            "total": 10,
+            "rate": 0.3
+          },
+          "Multimodal": {
+            "hit": 3,
+            "total": 10,
+            "rate": 0.3
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 0,
+            "total": 10,
+            "rate": 0.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "qwen3.5-4b (LLM standalone)": {
+      "elapsed_s": 93.31,
+      "metrics": {
+        "agreement_count": 45,
+        "total": 50,
+        "agreement_rate": 0.9,
+        "macro_f1": 0.9012,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "NLP": {
+            "hit": 8,
+            "total": 10,
+            "rate": 0.8
+          },
+          "Multimodal": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "Generative": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "RL_Embodied": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          }
+        },
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            9
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    },
+    "qwen3.5-9b (pro default, LLM)": {
+      "elapsed_s": 112.93,
+      "metrics": {
+        "agreement_count": 44,
+        "total": 50,
+        "agreement_rate": 0.88,
+        "macro_f1": 0.8776,
+        "parse_failures": 0,
+        "per_domain_recall": {
+          "CV": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "NLP": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "Multimodal": {
+            "hit": 9,
+            "total": 10,
+            "rate": 0.9
+          },
+          "Generative": {
+            "hit": 10,
+            "total": 10,
+            "rate": 1.0
+          },
+          "RL_Embodied": {
+            "hit": 6,
+            "total": 10,
+            "rate": 0.6
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            9,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            6
+          ]
+        ],
+        "labels": [
+          "CV",
+          "NLP",
+          "Multimodal",
+          "Generative",
+          "RL_Embodied"
+        ]
+      }
+    }
+  },
+  "image_retrieval": {
+    "clip-vit-base-patch32": {
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.33,
+          "recall_at_5_capped": 0.3612,
+          "recall_at_5_full": 0.3253,
+          "mrr_at_10": 0.5898,
+          "avg_single_query_ms": 5.75,
+          "median_single_query_ms": 5.71,
+          "p95_single_query_ms": 6.06
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.58,
+          "recall_at_5_capped": 0.64,
+          "recall_at_5_full": 0.5835,
+          "mrr_at_10": 0.9667,
+          "avg_single_query_ms": 5.78,
+          "median_single_query_ms": 5.67,
+          "p95_single_query_ms": 6.12
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.08,
+          "recall_at_5_capped": 0.0825,
+          "recall_at_5_full": 0.0671,
+          "mrr_at_10": 0.2129,
+          "avg_single_query_ms": 5.73,
+          "median_single_query_ms": 5.75,
+          "p95_single_query_ms": 6.03
+        }
+      }
+    },
+    "siglip2-so400m-14-378": {
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.695,
+          "recall_at_5_capped": 0.7612,
+          "recall_at_5_full": 0.689,
+          "mrr_at_10": 0.9187,
+          "avg_single_query_ms": 13.11,
+          "median_single_query_ms": 12.9,
+          "p95_single_query_ms": 13.55
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.73,
+          "recall_at_5_capped": 0.8025,
+          "recall_at_5_full": 0.7211,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 13.3,
+          "median_single_query_ms": 12.91,
+          "p95_single_query_ms": 14.03
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.66,
+          "recall_at_5_capped": 0.72,
+          "recall_at_5_full": 0.6568,
+          "mrr_at_10": 0.875,
+          "avg_single_query_ms": 12.93,
+          "median_single_query_ms": 12.86,
+          "p95_single_query_ms": 13.54
+        }
+      }
+    },
+    "siglip2-so400m-16-384": {
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.725,
+          "recall_at_5_capped": 0.7925,
+          "recall_at_5_full": 0.7158,
+          "mrr_at_10": 0.9688,
+          "avg_single_query_ms": 12.41,
+          "median_single_query_ms": 12.28,
+          "p95_single_query_ms": 13.27
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.74,
+          "recall_at_5_capped": 0.8125,
+          "recall_at_5_full": 0.7311,
+          "mrr_at_10": 0.975,
+          "avg_single_query_ms": 12.41,
+          "median_single_query_ms": 12.32,
+          "p95_single_query_ms": 13.27
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.71,
+          "recall_at_5_capped": 0.7725,
+          "recall_at_5_full": 0.7006,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 12.41,
+          "median_single_query_ms": 12.27,
+          "p95_single_query_ms": 13.09
+        }
+      }
+    },
+    "Caption-only (qwen3.5-9b + Qwen3-Emb-4B)": {
+      "visual_weight": 0.0,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.7,
+          "recall_at_5_capped": 0.7671,
+          "recall_at_5_full": 0.7044,
+          "mrr_at_10": 0.9437,
+          "avg_single_query_ms": 27.12,
+          "median_single_query_ms": 26.47,
+          "p95_single_query_ms": 30.86
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.68,
+          "recall_at_5_capped": 0.7483,
+          "recall_at_5_full": 0.6911,
+          "mrr_at_10": 0.9208,
+          "avg_single_query_ms": 27.2,
+          "median_single_query_ms": 26.57,
+          "p95_single_query_ms": 30.37
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.72,
+          "recall_at_5_capped": 0.7858,
+          "recall_at_5_full": 0.7178,
+          "mrr_at_10": 0.9667,
+          "avg_single_query_ms": 27.03,
+          "median_single_query_ms": 26.44,
+          "p95_single_query_ms": 30.86
+        }
+      }
+    },
+    "SigLIP2-378 + qwen3.5-9b Caption (vw=0.65)": {
+      "visual_weight": 0.65,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.735,
+          "recall_at_5_capped": 0.8075,
+          "recall_at_5_full": 0.7388,
+          "mrr_at_10": 0.9688,
+          "avg_single_query_ms": 40.18,
+          "median_single_query_ms": 39.59,
+          "p95_single_query_ms": 44.62
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.77,
+          "recall_at_5_capped": 0.845,
+          "recall_at_5_full": 0.7636,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 40.45,
+          "median_single_query_ms": 39.7,
+          "p95_single_query_ms": 45.92
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.7,
+          "recall_at_5_capped": 0.77,
+          "recall_at_5_full": 0.714,
+          "mrr_at_10": 0.975,
+          "avg_single_query_ms": 39.92,
+          "median_single_query_ms": 39.45,
+          "p95_single_query_ms": 43.44
+        }
+      }
+    }
+  },
+  "image_retrieval_weight_sweep": {
+    "0.00": {
+      "visual_weight": 0.0,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.7,
+          "recall_at_5_capped": 0.7671,
+          "recall_at_5_full": 0.7044,
+          "mrr_at_10": 0.9437,
+          "avg_single_query_ms": 27.12,
+          "median_single_query_ms": 26.47,
+          "p95_single_query_ms": 30.86
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.68,
+          "recall_at_5_capped": 0.7483,
+          "recall_at_5_full": 0.6911,
+          "mrr_at_10": 0.9208,
+          "avg_single_query_ms": 27.2,
+          "median_single_query_ms": 26.57,
+          "p95_single_query_ms": 30.37
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.72,
+          "recall_at_5_capped": 0.7858,
+          "recall_at_5_full": 0.7178,
+          "mrr_at_10": 0.9667,
+          "avg_single_query_ms": 27.03,
+          "median_single_query_ms": 26.44,
+          "p95_single_query_ms": 30.86
+        }
+      }
+    },
+    "0.35": {
+      "visual_weight": 0.35,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.735,
+          "recall_at_5_capped": 0.8088,
+          "recall_at_5_full": 0.7411,
+          "mrr_at_10": 0.9521,
+          "avg_single_query_ms": 40.24,
+          "median_single_query_ms": 39.63,
+          "p95_single_query_ms": 44.68
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.74,
+          "recall_at_5_capped": 0.815,
+          "recall_at_5_full": 0.7444,
+          "mrr_at_10": 0.9292,
+          "avg_single_query_ms": 40.5,
+          "median_single_query_ms": 39.75,
+          "p95_single_query_ms": 46.05
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.73,
+          "recall_at_5_capped": 0.8025,
+          "recall_at_5_full": 0.7378,
+          "mrr_at_10": 0.975,
+          "avg_single_query_ms": 39.97,
+          "median_single_query_ms": 39.51,
+          "p95_single_query_ms": 43.49
+        }
+      }
+    },
+    "0.50": {
+      "visual_weight": 0.5,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.735,
+          "recall_at_5_capped": 0.8075,
+          "recall_at_5_full": 0.7399,
+          "mrr_at_10": 0.9563,
+          "avg_single_query_ms": 40.23,
+          "median_single_query_ms": 39.63,
+          "p95_single_query_ms": 44.68
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.74,
+          "recall_at_5_capped": 0.815,
+          "recall_at_5_full": 0.7444,
+          "mrr_at_10": 0.9375,
+          "avg_single_query_ms": 40.5,
+          "median_single_query_ms": 39.75,
+          "p95_single_query_ms": 46.0
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.73,
+          "recall_at_5_capped": 0.8,
+          "recall_at_5_full": 0.7353,
+          "mrr_at_10": 0.975,
+          "avg_single_query_ms": 39.97,
+          "median_single_query_ms": 39.5,
+          "p95_single_query_ms": 43.49
+        }
+      }
+    },
+    "0.65": {
+      "visual_weight": 0.65,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.735,
+          "recall_at_5_capped": 0.8075,
+          "recall_at_5_full": 0.7388,
+          "mrr_at_10": 0.9688,
+          "avg_single_query_ms": 40.18,
+          "median_single_query_ms": 39.59,
+          "p95_single_query_ms": 44.62
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.77,
+          "recall_at_5_capped": 0.845,
+          "recall_at_5_full": 0.7636,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 40.45,
+          "median_single_query_ms": 39.7,
+          "p95_single_query_ms": 45.92
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.7,
+          "recall_at_5_capped": 0.77,
+          "recall_at_5_full": 0.714,
+          "mrr_at_10": 0.975,
+          "avg_single_query_ms": 39.92,
+          "median_single_query_ms": 39.45,
+          "p95_single_query_ms": 43.44
+        }
+      }
+    },
+    "0.80": {
+      "visual_weight": 0.8,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.72,
+          "recall_at_5_capped": 0.7913,
+          "recall_at_5_full": 0.7197,
+          "mrr_at_10": 0.9458,
+          "avg_single_query_ms": 40.18,
+          "median_single_query_ms": 39.59,
+          "p95_single_query_ms": 44.62
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.75,
+          "recall_at_5_capped": 0.825,
+          "recall_at_5_full": 0.7436,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 40.45,
+          "median_single_query_ms": 39.7,
+          "p95_single_query_ms": 45.92
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.69,
+          "recall_at_5_capped": 0.7575,
+          "recall_at_5_full": 0.6957,
+          "mrr_at_10": 0.9292,
+          "avg_single_query_ms": 39.92,
+          "median_single_query_ms": 39.45,
+          "p95_single_query_ms": 43.44
+        }
+      }
+    },
+    "1.00": {
+      "visual_weight": 1.0,
+      "caption_model": "qwen3.5-9b",
+      "metrics": {
+        "overall": {
+          "n": 40,
+          "p_at_5": 0.695,
+          "recall_at_5_capped": 0.7612,
+          "recall_at_5_full": 0.689,
+          "mrr_at_10": 0.9187,
+          "avg_single_query_ms": 13.11,
+          "median_single_query_ms": 12.89,
+          "p95_single_query_ms": 13.54
+        },
+        "en": {
+          "n": 20,
+          "p_at_5": 0.73,
+          "recall_at_5_capped": 0.8025,
+          "recall_at_5_full": 0.7211,
+          "mrr_at_10": 0.9625,
+          "avg_single_query_ms": 13.29,
+          "median_single_query_ms": 12.91,
+          "p95_single_query_ms": 14.02
+        },
+        "zh": {
+          "n": 20,
+          "p_at_5": 0.66,
+          "recall_at_5_capped": 0.72,
+          "recall_at_5_full": 0.6568,
+          "mrr_at_10": 0.875,
+          "avg_single_query_ms": 12.93,
+          "median_single_query_ms": 12.85,
+          "p95_single_query_ms": 13.53
+        }
+      }
+    }
+  }
+}
